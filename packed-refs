@@ -1,0 +1,25 @@
+# pack-refs with: peeled fully-peeled sorted 
+d35f15a3e6011b3f945fa0a019c03a216750d07e refs/remotes/origin/chore/ci-frontend-build
+cc9b08151a367a416b1c52edfa91dbce5f7818ed refs/remotes/origin/chore/ci-workflow
+219ead2360a5a1dd04a6c182641f0ac3f1dfd833 refs/remotes/origin/chore/prod-hardening
+9eaebf7dc7d58ccdbf7fd171e0c2b115f2d057c2 refs/remotes/origin/chore/testcontainers-upgrade
+54681317165327b425b0bf938b362ead1691361d refs/remotes/origin/chore/ui-refinements
+0cc2d5956295e489411a7f08b7458d5eec713ec2 refs/remotes/origin/chore/vite-proxy-target
+c4309ac7b3fec6935a22ce3bc3184ee799061893 refs/remotes/origin/docs/browser-verification
+265d34b4a0bbae92e6238687d2b053deb1ce291e refs/remotes/origin/docs/local-setup
+ac5dbdb4ffda1e34493835d3f576bb8b64a721d9 refs/remotes/origin/docs/readme-rewrite
+4cce6e296349c8004a737dcb3df93953180ec32a refs/remotes/origin/docs/session-notes
+bd08d45ee158bc33268cd23746d644a9bba2795f refs/remotes/origin/docs/verification-results
+b9a6b0b8b1a98c475d1e73a4cd34b4843ac9a199 refs/remotes/origin/feature/admin-screen
+6c51d8391f93a7a681fe106be215008a58c8badb refs/remotes/origin/feature/frontend-scaffold
+1d0eed33b3f763250f45e0236c966bdc6eb3468d refs/remotes/origin/feature/kafka-compose
+9a0fc793b6d5cfcf5dbe02f64d086e4635990e8c refs/remotes/origin/feature/kafka-contract-test
+5650737684f7ac550d84dfc16d956f65fe776df9 refs/remotes/origin/feature/kafka-lifecycle-test
+65159ba1f831604e01326e7d6d9ae41eaeaf41ba refs/remotes/origin/feature/my-tasks
+900b1ae8dba76151d3ff603a7f11ff96ab0c0917 refs/remotes/origin/feature/notifications-screen
+13f39628be487cd528c7363c7c85c5b57a0db68f refs/remotes/origin/feature/project-detail
+7cee85963f90110a9115aac098e122dc80b432e1 refs/remotes/origin/feature/task-description-form
+76a8dc0314f3e6ff0fb867115d9856317ddd0c6c refs/remotes/origin/fix/frontend-lint
+a9eb38975b42da43f6fe742431f61d24e51cf2a4 refs/remotes/origin/main
+6508533adff2a70babc558776f10d4a21a86ccb6 refs/tags/v1.0
+^ae76d61a34c4f4b1757c75196ab1834e9bee7c3a
